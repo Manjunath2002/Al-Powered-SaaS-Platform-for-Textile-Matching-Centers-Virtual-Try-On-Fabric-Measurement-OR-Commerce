@@ -1,0 +1,2 @@
+# Al-Powered-SaaS-Platform-for-Textile-Matching-Centers-Virtual-Try-On-Fabric-Measurement-OR-Commerce
+Designed and developed an Al-powered, multi-tenant SaaS platform that helps textile shops and matching centers digitize the customer shopping experience. The platform enables retailers to create QR codes for every dress material, allowing customers to instantly view product details, select a dress style (Saree, Lehenga, Half Saree, Gown, etc.),
